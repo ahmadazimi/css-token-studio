@@ -1,6 +1,6 @@
 {
   "name": "css-token-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Standalone CLI & Local Dev Server Design Token Studio for CSS Custom Properties, Tailwind CSS v4, and W3C DTCG JSON with OKLCH/HEX color picker, WCAG 2.1 auditing, smart role inference, and conditional RTL/BiDi preview.",
   "type": "module",
   "license": "MIT",
