@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* Modern Web Guidance: Logical CSS, Forced Colors, Top-layer @starting-style, and prefers-reduced-motion */
+
+:root {
+  color-scheme: dark;
+}
+
+/* Color swatches preserve exact colors in Forced Colors Mode */
+.ts-swatch {
+  forced-color-adjust: none;
+}
+
+/* Dialog / Modal scroll containment (never lock body with overflow: hidden) */
+.ts-dialog-content,
+.ts-popover-content,
+.ts-select-content {
+  overscroll-behavior: contain;
+}
+
+.ts-dialog-overlay {
+  overscroll-behavior: contain;
+  opacity: 1;
+  transition-property: opacity;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition-duration: 0.1s;
+  }
+}
+
+.ts-dialog-content,
+.ts-popover-content {
+  opacity: 1;
+  transition-property: opacity, transform;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transform: translateY(0) scale(1);
+
+    @starting-style {
+      transform: translateY(4px) scale(0.98);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition-duration: 0.1s;
+  }
+}
+
+@media (forced-colors: active) {
+  .ts-surface-border {
+    border-color: CanvasText;
+  }
+}

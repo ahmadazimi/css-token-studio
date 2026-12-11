@@ -1,0 +1,41 @@
+import { defineConfig } from "css-token-studio";
+
+export default defineConfig({
+  name: "Acme Design System (Example)",
+  source: {
+    file: "./tokens.css",
+    format: "tailwind-v4",
+    themes: {
+      light: ":root",
+      dark: ".dark",
+    },
+  },
+  roles: {
+    canvas: "--surface-canvas",
+    surface: "--surface-elevated",
+    surfaceSubtle: "--surface-subtle",
+    border: "--border-subtle",
+    borderStrong: "--border-strong",
+    ink: "--ink-primary",
+    inkSecondary: "--ink-secondary",
+    inkMuted: "--ink-muted",
+    inkInverse: "--ink-inverse",
+    primary: "--brand-primary",
+    primaryHover: "--brand-primary-hover",
+    primarySoft: "--brand-primary-soft",
+    accent: "--brand-accent",
+    accentSoft: "--brand-accent-soft",
+    success: "--status-success",
+    successSoft: "--status-success-soft",
+    warning: "--status-warning",
+    warningSoft: "--status-warning-soft",
+    error: "--status-error",
+    errorSoft: "--status-error-soft",
+    info: "--status-info",
+    infoSoft: "--status-info-soft",
+    fontSans: "--font-sans",
+    fontMono: "--font-mono",
+    radiusSurface: "--radius-surface",
+    radiusControl: "--radius-control",
+  },
+});

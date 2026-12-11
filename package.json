@@ -1,0 +1,104 @@
+{
+  "name": "css-token-studio",
+  "version": "0.1.0",
+  "description": "Standalone CLI & Local Dev Server Design Token Studio for CSS Custom Properties, Tailwind CSS v4, and W3C DTCG JSON with OKLCH/HEX color picker, WCAG 2.1 auditing, smart role inference, and conditional RTL/BiDi preview.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ahmad",
+    "url": "https://github.com/ahmadazimi"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmadazimi/css-token-studio.git"
+  },
+  "homepage": "https://github.com/ahmadazimi/css-token-studio#readme",
+  "bugs": {
+    "url": "https://github.com/ahmadazimi/css-token-studio/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "design-tokens",
+    "css-variables",
+    "tailwind-v4",
+    "oklch",
+    "dtcg",
+    "wcag",
+    "cli",
+    "developer-tools"
+  ],
+  "bin": {
+    "css-token-studio": "./dist/cli.js",
+    "token-studio": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    },
+    "./adapters": {
+      "types": "./dist/adapters/index.d.ts",
+      "import": "./dist/adapters/index.js"
+    },
+    "./server": {
+      "types": "./dist/server/index.d.ts",
+      "import": "./dist/server/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build:lib": "tsup",
+    "build:ui": "vite build --config vite.ui.config.ts",
+    "build": "pnpm run build:lib && pnpm run build:ui",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm run typecheck && pnpm run lint && pnpm test && pnpm run build"
+  },
+  "dependencies": {
+    "culori": "^4.0.2",
+    "jiti": "^2.7.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@radix-ui/react-dialog": "^1.3.2",
+    "@radix-ui/react-popover": "^1.3.2",
+    "@radix-ui/react-select": "^2.4.2",
+    "@radix-ui/react-slider": "^1.6.2",
+    "@radix-ui/react-switch": "^1.4.2",
+    "@radix-ui/react-tabs": "^1.2.2",
+    "@radix-ui/react-tooltip": "^1.4.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^9.39.5",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsup": "^9.0.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

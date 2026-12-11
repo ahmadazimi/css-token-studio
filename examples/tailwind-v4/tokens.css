@@ -1,0 +1,70 @@
+/* Sample Tailwind CSS v4 Design Tokens */
+@import "tailwindcss";
+
+:root {
+  --surface-canvas: #f8fafc;
+  --surface-elevated: #ffffff;
+  --surface-subtle: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --ink-inverse: #ffffff;
+
+  --brand-primary: oklch(0.51 0.23 264);
+  --brand-primary-hover: oklch(0.45 0.23 264);
+  --brand-primary-soft: oklch(0.95 0.03 264);
+  --brand-accent: #e11d48;
+  --brand-accent-soft: #fff1f2;
+
+  --status-success: #15803d;
+  --status-success-soft: #dcfce7;
+  --status-warning: #a16207;
+  --status-warning-soft: #fef9c3;
+  --status-error: #b91c1c;
+  --status-error-soft: #fee2e2;
+  --status-info: #0369a1;
+  --status-info-soft: #e0f2fe;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --leading-heading: 1.25;
+  --leading-body: 1.55;
+  --tracking-heading: -0.015em;
+  --tracking-body: 0;
+
+  --space-card-inline: 1.25rem;
+  --space-card-block: 1.25rem;
+  --space-section-gap: 1.5rem;
+  --space-item-gap: 0.75rem;
+  --radius-surface: 0.875rem;
+  --radius-control: 0.625rem;
+}
+
+.dark {
+  --surface-canvas: #0b0f17;
+  --surface-elevated: #111827;
+  --surface-subtle: #1e293b;
+  --border-subtle: #1f2937;
+  --border-strong: #374151;
+  --ink-primary: #f8fafc;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #0f172a;
+
+  --brand-primary: oklch(0.7 0.17 264);
+  --brand-primary-hover: oklch(0.76 0.16 264);
+  --brand-primary-soft: oklch(0.24 0.06 264);
+  --brand-accent: #fb7185;
+  --brand-accent-soft: #3b1219;
+
+  --status-success: #4ade80;
+  --status-success-soft: #052e16;
+  --status-warning: #facc15;
+  --status-warning-soft: #422006;
+  --status-error: #f87171;
+  --status-error-soft: #450a0a;
+  --status-info: #38bdf8;
+  --status-info-soft: #082f49;
+}
